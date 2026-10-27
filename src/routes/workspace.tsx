@@ -27,7 +27,7 @@ export const Route = createFileRoute("/workspace")({
   component: Workspace,
   head: () => ({
     meta: [
-      { title: "AI Workspace — Noeta" },
+      { title: "AI Workspace — Funi" },
       {
         name: "description",
         content:
